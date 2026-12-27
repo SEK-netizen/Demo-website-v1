@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Menu — Maison Roast</title><link rel="stylesheet" href="styles.css"></head>
+<style>
+.menu-tab {
+  border: 1px solid #ccc;
+  border-radius: 15px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.add-button {
+  background-color: var(--terracotta);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 15px;
+  cursor: pointer;
+}
+ 
+.nav-cta {
+         cursor: pointer;
+         }
+
+</style>
+<body><div class="announcement">A neighbourhood café · Islamabad · F-11 & F-7</div>
+<header class="site-header"><nav class="nav container"><a class="wordmark" href="index.html">maison roast.<small>coffee · kitchen · bakery</small></a><button class="menu-toggle" aria-label="Open navigation">☰</button><div class="nav-links"><a href="index.html">Home</a><a href="story.html">Our story</a><a class="active" href="menu.html">Menu</a></div><span class="nav-cta" id="bagCount">Your bag · 0</span></nav></header>
+<main><section class="page-intro container"><div class="eyebrow">Made fresh, served with care</div><h1>Something lovely<br>for <em style="color:var(--terracotta)">every mood.</em></h1><p>Explore the café favourites. Choose a category, take your time and add something to your bag.</p></section>
+<section class="section container" style="padding-top:30px"><div class="menu-tabs"><button class="menu-tab active" data-filter="all">All favourites</button><button class="menu-tab" data-filter="coffee">Coffee</button><button class="menu-tab" data-filter="bakery">Bakery & sweet</button><button class="menu-tab" data-filter="food">From the kitchen</button></div><div class="product-grid">
+<article class="product-card" data-category="coffee"><div class="product-photo"><div class="food"><img src="https://imgs.search.brave.com/pVudetiRf3uxjjcskCcK1z0f_fCWg01K91UKO2caUv0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/bGV5YXJlY2lwZXMu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDI2LzA0L2lpejNy/OWJ3ajZ4YnhqbGhx/N25jLndlYnA"></div></div><div class="product-meta"><h3>Brown butter latte</h3><span class="price">Rs. 850</span></div><p class="product-desc">Double espresso, silky milk and a delicate toasted note.</p><button class="add-button" data-name="Brown butter latte" data-price="850">Add to bag +</button></article>
+<article class="product-card" data-category="bakery"><div class="product-photo"><div class="food"><img src="https://imgs.search.brave.com/EynQzuWxzXzaAEkyd08U8jauVEkN9wU2vaCj19xjG-c/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9nb2xk/ZW4tYnV0dGVyLWNy/b2lzc2FudC1ibGFj/ay1jZXJhbWljLXBs/YXRlLWlzb2xhdGVk/LXRyYW5zcGFyZW50/LWJhY2tncm91bmQt/ZnJlc2gtZmxha3kt/ZnJlbmNoLXBhc3Ry/eS12aXNpYmxlLWxh/eWVycy0zNzEwODk2/MzguanBn"></div></div><div class="product-meta"><h3>Butter croissant</h3><span class="price">Rs. 620</span></div><p class="product-desc">Golden, flaky layers made fresh each morning.</p><button class="add-button" data-name="Butter croissant" data-price="620">Add to bag +</button></article>
+<article class="product-card" data-category="bakery"><div class="product-photo"><div class="food"><img src="https://imgs.search.brave.com/KN1t4qfuI92gyoSs-zp4wcfpDjL3KzFvG2rU2qC0BtE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ib2pv/bmdvdXJtZXQuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDI1/LzAyL2dsdXRlbi1m/cmVlLWJhc3F1ZS1j/aGVlc2VjYWtlLTEz/LmpwZw"></div></div><div class="product-meta"><h3>Basque cheesecake</h3><span class="price">Rs. 1,050</span></div><p class="product-desc">A creamy centre and deeply caramelised top.</p><button class="add-button" data-name="Basque cheesecake" data-price="1050">Add to bag +</button></article>
+<article class="product-card" data-category="coffee"><div class="product-photo"><div class="food"><img src="https://imgs.search.brave.com/HBdQre9VuuxcvJh4554bm-Fpu9NMQvOzsqSeWJ9fZ0Q/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90aGVn/aXJsb25ibG9vci5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjAvMDUvVmFuaWxs/YS1Td2VldC1DcmVh/bS1Db2xkLUJyZXct/MTguanBn" alt="Vanilla cold brew"></div></div><div class="product-meta"><h3>Vanilla cold brew</h3><span class="price">Rs. 780</span></div><p class="product-desc">Slow-steeped coffee with house-made vanilla.</p><button class="add-button" data-name="Vanilla cold brew" data-price="780">Add to bag +</button></article>
+<article class="product-card" data-category="food"><div class="product-photo"><div class="food"><img src="https://imgs.search.brave.com/7ca8jz3eOxS5qHK8Gf0kbKrVSc4hMp4gFnWTEPuOG0s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9hbmFm/ZmFpcmZyb210aGVo/ZWFydC5jb20vd3At/Y29udGVudC91cGxv/YWRzLzIwMTYvMDIv/R2FyZGVuLUNsdWIt/SG9hZ2llLVNhbmR3/aWNoLTQtNjAweDgw/MC5qcGc"></div></div><div class="product-meta"><h3>Garden club sandwich</h3><span class="price">Rs. 1,250</span></div><p class="product-desc">Toasted sourdough, crisp greens and herbed spread.</p><button class="add-button" data-name="Garden club sandwich" data-price="1250">Add to bag +</button></article>
+<article class="product-card" data-category="bakery"><div class="product-photo"><div class="food"><img src="https://imgs.search.brave.com/N_YoZ4OH_XcDNEaXLrW6hyVdWbtjGk2HH7ZnLXDpLv8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/dGhlZW5kbGVzc21l/YWwuY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDE2LzAyL2Jy/b3duLWJ1dHRlci1z/ZWEtc2FsdC1jaG9j/b2xhdGUtY2hpcC1j/b29raWVzLTMuanBn"></div></div><div class="product-meta"><h3>Sea salt cookie</h3><span class="price">Rs. 480</span></div><p class="product-desc">A soft-centred chocolate cookie finished with sea salt.</p><button class="add-button" data-name="Sea salt cookie" data-price="480">Add to bag +</button></article>
+</div></section></main>
+<footer class="footer"><div class="footer-inner container"><a class="wordmark" href="index.html">maison roast.</a><span>F-11 Markaz · F-7 Markaz · Islamabad</span><span>Instagram · LinkedIn · © 2026 Concept</span></div></footer><div class="cart-status" id="cartStatus" hidden></div><script src="script.js"></script></body></html>
